@@ -1,41 +1,35 @@
-# Website
+# Chatbot Creator Docs
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+Documentación oficial de [Chatbot Creator](https://docs.chatbotcreator.net/) creá, personalizá y publicá agentes de IA en tu web.
 
-## Installation
+Construido con [Docusaurus](https://docusaurus.io/).
 
-```bash
-yarn
-```
-
-## Local Development
+## Desarrollo local
 
 ```bash
-yarn start
+npm install
+npm start
 ```
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
+Levanta un servidor local con hot-reload en `http://localhost:3000`.
 
 ## Build
 
 ```bash
-yarn build
+npm run build
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+Genera el contenido estático en la carpeta `build/`, listo para deployar en cualquier hosting.
 
-## Deployment
+## Estructura
 
-Using SSH:
-
-```bash
-USE_SSH=true yarn deploy
+```
+docs/           # Contenido de la documentación (Markdown/MDX)
+src/            # Componentes y páginas custom
+static/         # Assets estáticos
+docusaurus.config.ts
 ```
 
-Not using SSH:
+## Deploy
 
-```bash
-GIT_USER=<Your GitHub username> yarn deploy
-```
-
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+El sitio se publica en [docs.chatbotcreator.net](https://docs.chatbotcreator.net/).
