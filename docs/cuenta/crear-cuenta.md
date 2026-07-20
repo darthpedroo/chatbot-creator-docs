@@ -37,9 +37,3 @@ Si no te acordás tu contraseña:
 1. Pedí un restablecimiento de contraseña desde la pantalla de login.
 2. Te va a llegar un mail con un código.
 3. Usá ese código para definir una contraseña nueva.
-
-Por seguridad, este flujo siempre muestra el mismo mensaje de éxito exista o no una cuenta con ese email.
-
-## ¿Y cómo cambio mi contraseña ya logueado?
-
-Ese flujo (y cerrar sesión) no está acá, vive en tu perfil, una vez que iniciaste sesión. Ver [Perfil y sesión](/docs/cuenta/perfil-y-sesion).
