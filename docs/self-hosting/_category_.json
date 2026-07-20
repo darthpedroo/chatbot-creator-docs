@@ -1,0 +1,8 @@
+{
+  "label": "Self Hosting",
+  "position": 6,
+  "link": {
+    "type": "generated-index",
+    "description": "Cómo desplegar tu propia instancia de Chatbot Creator."
+  }
+}

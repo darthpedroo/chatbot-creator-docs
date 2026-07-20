@@ -1,0 +1,8 @@
+{
+  "label": "Mantenimiento",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "Backups y actualizaciones de tu instancia."
+  }
+}

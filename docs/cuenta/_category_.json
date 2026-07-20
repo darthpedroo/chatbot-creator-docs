@@ -1,0 +1,8 @@
+{
+  "label": "Tu cuenta",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "Crear tu cuenta y administrar tu perfil."
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "label": "Crear y configurar tu agente",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "Cómo crear un chatbot, personalizarlo y conectarle herramientas y archivos."
+  }
+}
