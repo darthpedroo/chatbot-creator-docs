@@ -12,7 +12,7 @@ Para crear un agente completá:
 
 - **Agent Name**: el nombre de tu agente.
 - **Short Description**: una descripción corta de qué hace.
-- **Model**: el modelo de IA que va a usar para responder.
+- **Model**: el modelo de IA que va a usar para responder (gpt, gemini, ollama).
 - **Prompt**: las instrucciones del sistema qué tiene que saber el bot, cómo tiene que responder, qué tono usar. Tiene un contador de caracteres para ayudarte a dimensionarlo.
 
 ![pantalla de creación de agente con los campos Agent Name, Short Description, Model y Prompt completos, y la Biblioteca de Plantillas al costado](create_agent.png)
