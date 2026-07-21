@@ -22,7 +22,7 @@ const FeatureList: FeatureItem[] = [
     title: 'Con el contexto de tu negocio',
     description: (
       <>
-        Subile archivos o conectale herramientas externas por MCP para que
+        Subí archivos o conectale herramientas externas por MCP para que
         responda con información real, no solo con lo que sabe el modelo.
       </>
     ),

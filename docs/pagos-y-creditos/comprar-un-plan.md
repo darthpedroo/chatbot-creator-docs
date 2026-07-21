@@ -15,10 +15,8 @@ En la página de **Planes** vas a ver los planes disponibles (ver la tabla compl
 
 El pago se procesa con **Mercado Pago**: al elegir un plan se abre el checkout de Mercado Pago directamente en la misma página.
 
-
-### Solo se puede subir de plan
-
-Mientras tengas un plan activo, **solo podés comprar un plan de precio mayor al actual** no se puede bajar de plan ni comprar uno lateral hasta que el plan activo venza (ver el ciclo de 30 días en [Cómo funcionan los créditos](/docs/pagos-y-creditos/planes-y-creditos)).
+### Mejorá tu plan cuando quieras
+Con un plan activo podés pasarte a uno de mayor precio en cualquier momento, incluso si te quedaste sin créditos. El cambio a un plan menor o lateral queda disponible cuando vence tu plan actual (ver el ciclo de 30 días en [Cómo funcionan los créditos](/docs/pagos-y-creditos/planes-y-creditos)).
 
 ## Historial de compras
 

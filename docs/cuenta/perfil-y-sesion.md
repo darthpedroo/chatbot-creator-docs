@@ -4,7 +4,7 @@ sidebar_position: 2
 
 # Perfil y sesión
 
-Una vez que iniciaste sesión, tu información de cuenta vive en el banner de perfil que aparece arriba de "Mis Chatbots" y del Dashboard.
+Una vez que iniciaste sesión, tu información de cuenta se encuentra en el banner de perfil que aparece arriba de "Mis Chatbots" y del Dashboard.
 
 ## Ver tus datos
 
