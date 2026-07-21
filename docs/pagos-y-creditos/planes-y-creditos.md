@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # Cómo funcionan los créditos
 
-Cada mensaje que responde uno de tus agentes consume **créditos** de tu cuenta, no un contador simple de mensajes ni de tokens en bruto cada plan tiene su propia equivalencia de créditos según el modelo que uses.
+Cada mensaje que responde uno de tus agentes consume **créditos** de tu cuenta.
 
 ## Planes disponibles
 Consultar planes y precios en la web.
