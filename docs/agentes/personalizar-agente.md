@@ -9,7 +9,8 @@ Desde la pantalla de edición de tu agente podés ajustar todo lo que no se conf
 ## Apariencia y comportamiento
 
 - **Chatbot Theme**: el estilo visual del widget flotante. Hay varios temas para elegir: `light`, `dark`, `emerald`, `midnight`, `sunset`, `ocean`, `cyberpunk`, `corporate`, `rose` y `high_contrast`.
-- **Welcome Message**: el mensaje que ve el usuario apenas abre el chat.
+- **Welcome Message**: el mensaje que ve el usuario apenas abre el chat. Puede llevar botones; ver [Botones de respuesta](/docs/agentes/botones-de-respuesta).
+- **Enable reply buttons** y **Max buttons per reply**: permiten que el chatbot muestre botones debajo de sus respuestas. Ver [Botones de respuesta](/docs/agentes/botones-de-respuesta).
 - **Frequently Asked Questions**: una lista de preguntas sugeridas que se muestran como accesos rápidos dentro del chat.
 - **System Prompt**: las instrucciones del agente (lo mismo que el Prompt de la creación, editable en cualquier momento).
 
