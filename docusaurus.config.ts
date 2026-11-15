@@ -27,6 +27,12 @@ const config: Config = {
 
   onBrokenLinks: 'throw',
 
+  // Mismas fuentes que chatbot-creator-frontend
+  stylesheets: [
+    'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Martian+Mono:wght@400;500&display=swap',
+    'https://api.fontshare.com/v2/css?f%5B%5D=switzer@400,500,600&display=swap',
+  ],
+
   // Even if you don't use internationalization, you can use this field to set
   // useful metadata like html lang. For example, if your site is Chinese, you
   // may want to replace "en" with "zh-Hans".
@@ -46,7 +52,9 @@ const config: Config = {
           editUrl:
             'https://github.com/darthpedroo/chatbot-creator-docs/tree/main/',
         },
-        
+        theme: {
+          customCss: './src/css/custom.css',
+        },
       } satisfies Preset.Options,
     ],
   ],
