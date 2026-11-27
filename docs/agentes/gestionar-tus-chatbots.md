@@ -8,6 +8,8 @@ En "Mis Chatbots" vas a encontrar el listado de todos tus agentes, cada uno con 
 
 ![Listado de "MIS CHATBOTS"](mis_chatbots.png)
 
+Si tenés muchos agentes, por ejemplo de distintos clientes, ponéles [tags](/docs/agentes/tags) y filtrá el listado por ellas desde arriba de la página.
+
 ## Source: copiar el script de integración
 
 El botón "Source" copia al portapapeles el `<script>` con el `data-agent-id` de ese agente, listo para pegar en tu web. Ver [Integrar el widget en HTML](/docs/integrations/html) o [en React](/docs/integrations/react) para el paso a paso completo.

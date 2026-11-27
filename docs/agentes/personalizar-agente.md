@@ -8,11 +8,13 @@ Desde la pantalla de edición de tu agente podés ajustar todo lo que no se conf
 
 ## Apariencia y comportamiento
 
+- **Tags**: etiquetas para agrupar tus agentes (por ejemplo, por cliente) y filtrarlos en My Chatbots. No cambian cómo responde el agente. Ver [Tags](/docs/agentes/tags).
 - **Chatbot Theme**: el estilo visual del widget flotante. Hay varios temas para elegir: `light`, `dark`, `emerald`, `midnight`, `sunset`, `ocean`, `cyberpunk`, `corporate`, `rose` y `high_contrast`.
 - **Welcome Message**: el mensaje que ve el usuario apenas abre el chat. Puede llevar botones; ver [Botones de respuesta](/docs/agentes/botones-de-respuesta).
 - **Enable reply buttons** y **Max buttons per reply**: permiten que el chatbot muestre botones debajo de sus respuestas. Ver [Botones de respuesta](/docs/agentes/botones-de-respuesta).
 - **Frequently Asked Questions**: una lista de preguntas sugeridas que se muestran como accesos rápidos dentro del chat.
-- **System Prompt**: las instrucciones del agente (lo mismo que el Prompt de la creación, editable en cualquier momento).
+- **System Prompt**: las instrucciones del agente (lo mismo que el Prompt de la creación, editable en cualquier momento). Puede incluir textos guardados en tu cuenta que se reutilizan entre agentes; ver [Snippets](/docs/agentes/snippets).
+- **MCP Server Tools**: los MCP servers que usa el agente y qué tools de cada uno tiene habilitadas. Ver [Conectar MCP Servers](/docs/agentes/mcp-servers).
 
 ![edit agent component](edit_agent.png)
 
